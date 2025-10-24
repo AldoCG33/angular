@@ -33,8 +33,6 @@
         </div>
       </div>
       <!-- END DATA INPUT -->
-
-
       <div class="sm:col-span-3">
         <label for="last-name" class="block text-sm/6 font-medium text-gray-900">All my task</label>
         <div class="mt-5">
@@ -51,13 +49,8 @@
             <li class="px-3 py-1.5 rounded-lg shadow-md flex justify-between items-center
               bg-white hover:bg-gray-100 transition">
               <div class="flex items-center gap-3">
-                <input type="checkbox"
-                [checked]="task.completed"
-                (change)="toggleCompleted(task.id)"
-                class="h-5 w-5 text-indigo-600 border-gray-300 rounded focus:ring-indigo-500"
-                >
 
-                  <span class="text-gray-800" [class.line-through]="task.completed">
+                  <span class="text-gray-800">
                     {{ task.name }}
                     </span>
                 </div>

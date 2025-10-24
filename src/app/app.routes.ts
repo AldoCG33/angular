@@ -4,6 +4,8 @@ import { CounterPageComponent } from './pages/counter-page/counter-page.componen
 import { StructuralDirectivesPageComponent } from './pages/structural-directives-page/structural-directives-page.component';
 import { AttributeDirectivesPageComponent } from './pages/ attribute-directives-page/ attribute-directives-page.component';
 import { DataBindingPageComponent } from './pages/data-binding-page/data-binding-page.component';
+import { ServicePageComponent as SevicePageComponent } from './pages/service-page/service-page.component';
+import { PagesPipesComponent } from './pages/pages-pipes/pages-pipes.component';
 
 export const routes: Routes = [
     { path: 'home', component: HomePageComponent, },
@@ -11,6 +13,8 @@ export const routes: Routes = [
     { path: 'structural-directives', component: StructuralDirectivesPageComponent },
     { path:'attribute-directives', component: AttributeDirectivesPageComponent},
     { path:'data-binding', component: DataBindingPageComponent},
+    { path: 'service-page', component: SevicePageComponent},
+    {path: 'pipes', component: PagesPipesComponent},
     { path: '**', redirectTo: 'home', pathMatch: 'full' }
    
 ];

@@ -2,6 +2,12 @@
 export interface IndexTask {
     id:number;
     name:string;
-    completed:boolean;
+    
 
+ }
+
+
+ export interface IMenu{
+    label:String;
+    route:String
  }

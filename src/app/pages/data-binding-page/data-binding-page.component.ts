@@ -14,13 +14,7 @@ export class DataBindingPageComponent {
   tasks = signal<IndexTask[]>([]);
   message = signal('');
   
-   toggleCompleted(id: number) {
-    this.tasks.update(tasks =>
-      tasks.map(task =>
-        task.id === id ? { ...task, completed: !task.completed } : task
-      )
-    );
-  }
+   
   resetTask(){
     this.text_field.set('');
     this.message.set('');
@@ -39,7 +33,6 @@ export class DataBindingPageComponent {
     const newTask: IndexTask = {
       id: this.tasks().length + 1,
       name: this.text_field(),
-      completed: false
     };
     this.tasks.update( tasks => [...tasks, newTask] );
     this.resetTask();

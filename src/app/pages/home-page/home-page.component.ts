@@ -6,5 +6,5 @@ import { Component } from '@angular/core';
   templateUrl: './home-page.component.html',
 })
 export class HomePageComponent { 
-  message: string ='bienvenido a la pagina principal desde 0 en angular';
+  message: string ='bienvenido a Angular desde 0';
 }
